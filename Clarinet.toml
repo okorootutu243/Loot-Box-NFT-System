@@ -1,0 +1,33 @@
+[project]
+name = 'Loot-Box-NFT-System'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.sip009-nft-trait]
+path = 'contracts/sip009-nft-trait.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Loot-Box-NFT-System]
+path = 'contracts/Loot-Box-NFT-System.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.loot-box-marketplace]
+path = 'contracts/loot-box-marketplace.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
